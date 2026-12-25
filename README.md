@@ -2,7 +2,7 @@
 
 Dokumen hidup. Setiap ada perubahan penting di proyek, Muse memperbarui dokumen ini dan menaikkan nomor versinya. AI lain (Meta AI, Claude, ChatGPT, Gemini) membaca dokumen ini sebagai satu-satunya acuan bersama sebelum memberi saran, membuat tema, atau menulis kode untuk Laras Tamu.
 
-Versi dokumen: 3 — 25 Desember 2026, 11.05 WIB. Rumah dokumen ini: repo GitHub publik `newmeynova-ship-it/larastamu-kolaborasi`. AI lain membaca versi terbaru dari repo itu sebelum bekerja dan menyebut versi yang dibacanya. Isi repo hanya dokumen acuan + contoh kontrak tema, bukan kode engine, bukan rahasia.
+Versi dokumen: 4 — 25 Desember 2026, 11.10 WIB. Rumah dokumen ini: repo GitHub publik `newmeynova-ship-it/larastamu-kolaborasi`. AI lain membaca versi terbaru dari repo itu sebelum bekerja dan menyebut versi yang dibacanya. Isi repo hanya dokumen acuan + contoh kontrak tema, bukan kode engine, bukan rahasia.
 Pemilik proyek: MASMERD (owner). Keputusan akhir selalu milik owner bersama Muse. AI lain adalah kontributor: boleh berkreasi visual dan mengusulkan, tidak mengubah keputusan terkunci tanpa persetujuan owner.
 
 ---
@@ -32,7 +32,7 @@ Pemilik proyek: MASMERD (owner). Keputusan akhir selalu milik owner bersama Muse
 - **Tombol floating bagikan WhatsApp dihapus permanen** (keputusan owner). Tombol musik floating tetap bila ada musik.
 
 ### Harga & aturan bisnis terkunci
-- Regular **Rp49.000**, Premium **Rp99.000**, Signature **Rp149.000**.
+- Regular **Rp55.000**, Premium **Rp99.000**, Signature **Rp149.000** (keputusan owner 25 Des 2026, harga mulai 55 ribu). Masa aktif Regular 6 bulan, Premium 12 bulan, Signature 12 bulan, perpanjangan Rp29.000 per 6 bulan.
 - Komisi reseller **30%**. DP minimum **50%**. Pembayaran manual, dikonfirmasi owner/admin.
 - Gerbang publish menurut tier: draft boleh dipratinjau dengan peringatan tier, publish diblokir bila tema di atas tier order, owner bisa override.
 - Bismillah di undangan adalah pilihan customer, bawaan menyala, bisa dimatikan.
@@ -136,11 +136,11 @@ Prinsip: tier membedakan **kekayaan visual dan gerak**, bukan fitur dasar. Semua
 Semua tier: cover + nama tamu pribadi dari token link, quote, mempelai, countdown, kartu acara + tombol Maps, galeri, amplop digital + salin nomor, RSVP + ucapan, musik latar, pratinjau WhatsApp rapi, laporan pemesan.
 
 - **Tamu pribadi tanpa batas di semua tier** (keputusan owner 25 Des 2026). Tidak ada biaya tambahan per tamu. Ini bahan jualan: customer tidak dijebak naik tier karena jumlah tamu.
-- **Regular**: galeri maks 6 foto, musik dari pustaka Laras Tamu.
-- **Premium**: galeri maks 12 foto, musik unggahan customer, varian foto/non-foto, pilihan warna aksen terbatas.
-- **Signature**: galeri maks 20 foto, video pembuka/motion, kustomisasi ornamen/warna, prioritas pengerjaan.
+- **Regular**: galeri maks 10 foto, musik dari pustaka Laras Tamu, masa aktif 6 bulan.
+- **Premium**: galeri maks 20 foto + video, musik unggahan customer, varian foto/non-foto, masa aktif 12 bulan.
+- **Signature**: galeri maks 40 foto, video/motion, kustomisasi ornamen/warna, prioritas pengerjaan, masa aktif 12 bulan.
 
-Batas galeri di atas usulan Muse, belum disahkan owner. Fitur dasar tidak boleh dikunci di tier atas; tier membedakan kekayaan visual, kapasitas foto, dan kustomisasi.
+Pembatasan tier mengikuti pola pasar atas keputusan owner 25 Des 2026: Regular galeri 10 foto + musik pustaka + aktif 6 bulan; Premium galeri 20 foto + video + musik unggahan sendiri + aktif 12 bulan; Signature galeri 40 foto + video/motion + kustomisasi + aktif 12 bulan. Penegakan batas galeri di engine belum dibangun, pekerjaan berikutnya. Fitur dasar tidak boleh dikunci di tier atas; tier membedakan kekayaan visual, kapasitas foto, dan kustomisasi.
 
 ### Larangan semua tier
 - Tombol floating bagikan WhatsApp. Musik autoplay tanpa interaksi tamu. Teks kecil di bawah 12px untuk isi penting. Ornamen menutupi nama/tanggal/nama tamu. Aset jiplakan brand lain. Placeholder gambar stok generik sebagai hasil akhir.
@@ -161,7 +161,7 @@ Batas galeri di atas usulan Muse, belum disahkan owner. Fitur dasar tidak boleh 
 ## 6. Daftar keputusan terkunci (ringkas)
 
 - Satu engine, tema hanya kulit; definisi tema berversi di database.
-- Harga 49/99/149 ribu, komisi reseller 30%, DP min 50%, pembayaran manual.
+- Harga 55/99/149 ribu, komisi reseller 30%, DP min 50%, pembayaran manual, masa aktif 6/12/12 bulan, perpanjangan Rp29.000/6 bulan.
 - Apex = landing + katalog, dash = login + dashboard, api = API.
 - Storage B2, bukan R2; tidak ada kartu orang lain; rahasia tidak lewat chat.
 - Nama tamu dari token link, bukan `?to=`; data tamu tidak di file publik.
