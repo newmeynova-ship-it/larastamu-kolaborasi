@@ -2,7 +2,7 @@
 
 Dokumen hidup. Setiap ada perubahan penting di proyek, Muse memperbarui dokumen ini dan menaikkan nomor versinya. AI lain (Meta AI, Claude, ChatGPT, Gemini) membaca dokumen ini sebagai satu-satunya acuan bersama sebelum memberi saran, membuat tema, atau menulis kode untuk Laras Tamu.
 
-Versi dokumen: 6 — 25 Desember 2026, 12.35 WIB. Rumah dokumen ini: repo GitHub publik `newmeynova-ship-it/larastamu-kolaborasi`. AI lain membaca versi terbaru dari repo itu sebelum bekerja dan menyebut versi yang dibacanya. Isi repo hanya dokumen acuan + contoh kontrak tema, bukan kode engine, bukan rahasia.
+Versi dokumen: 7 — 25 Desember 2026, 13.25 WIB. Rumah dokumen ini: repo GitHub publik `newmeynova-ship-it/larastamu-kolaborasi`. AI lain membaca versi terbaru dari repo itu sebelum bekerja dan menyebut versi yang dibacanya. Isi repo hanya dokumen acuan + contoh kontrak tema, bukan kode engine, bukan rahasia.
 Pemilik proyek: MASMERD (owner). Keputusan akhir selalu milik owner bersama Muse. AI lain adalah kontributor: boleh berkreasi visual dan mengusulkan, tidak mengubah keputusan terkunci tanpa persetujuan owner.
 
 ---
