@@ -2,7 +2,7 @@
 
 Dokumen hidup. Setiap ada perubahan penting di proyek, Muse memperbarui dokumen ini dan menaikkan nomor versinya. AI lain (Meta AI, Claude, ChatGPT, Gemini) membaca dokumen ini sebagai satu-satunya acuan bersama sebelum memberi saran, membuat tema, atau menulis kode untuk Laras Tamu.
 
-Versi dokumen: 4 — 25 Desember 2026, 11.10 WIB. Rumah dokumen ini: repo GitHub publik `newmeynova-ship-it/larastamu-kolaborasi`. AI lain membaca versi terbaru dari repo itu sebelum bekerja dan menyebut versi yang dibacanya. Isi repo hanya dokumen acuan + contoh kontrak tema, bukan kode engine, bukan rahasia.
+Versi dokumen: 5 — 25 Desember 2026, 11.15 WIB. Rumah dokumen ini: repo GitHub publik `newmeynova-ship-it/larastamu-kolaborasi`. AI lain membaca versi terbaru dari repo itu sebelum bekerja dan menyebut versi yang dibacanya. Isi repo hanya dokumen acuan + contoh kontrak tema, bukan kode engine, bukan rahasia.
 Pemilik proyek: MASMERD (owner). Keputusan akhir selalu milik owner bersama Muse. AI lain adalah kontributor: boleh berkreasi visual dan mengusulkan, tidak mengubah keputusan terkunci tanpa persetujuan owner.
 
 ---
@@ -102,13 +102,13 @@ Menerjemahkan definisi ke skema engine (canvas 390 lebar, frame elemen, binding 
 
 ---
 
-## 4. Aturan visual per tier (usulan Muse, menunggu pengesahan owner)
+## 4. Aturan visual dan fitur per tier
 
-Keputusan owner yang sudah terkunci di bagian ini: tamu pribadi tanpa batas semua tier, tanpa biaya tambahan per tamu.
+Status bagian ini: harga, tamu pribadi tanpa batas, pembatasan fitur pola pasar, dan masa aktif adalah keputusan owner 25 Des 2026 dan terkunci. Rincian kekayaan visual per tier adalah usulan Muse yang mengikuti pola pasar; owner boleh mengubahnya kapan pun, dan perubahan itu menaikkan versi dokumen.
 
 Prinsip: tier membedakan **kekayaan visual dan gerak**, bukan fitur dasar. Semua tier tetap rapi, cepat, dan terbaca. Tidak ada tier yang sengaja dibuat jelek.
 
-### Regular — Rp49.000
+### Regular — Rp55.000
 - 1 keluarga gaya, varian tanpa foto dan dengan foto sederhana.
 - Layer terbatas: background + ornamen sudut/atas-bawah (3–5 layer), tanpa ilustrasi adegan besar.
 - Animasi dasar: fade-up section, pulse tombol. Tanpa sway/settle/parallax.
