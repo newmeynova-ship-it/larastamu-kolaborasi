@@ -2,7 +2,7 @@
 
 Dokumen hidup. Setiap ada perubahan penting di proyek, Muse memperbarui dokumen ini dan menaikkan nomor versinya. AI lain (Meta AI, Claude, ChatGPT, Gemini) membaca dokumen ini sebagai satu-satunya acuan bersama sebelum memberi saran, membuat tema, atau menulis kode untuk Laras Tamu.
 
-Versi dokumen: 5 — 25 Desember 2026, 11.15 WIB. Rumah dokumen ini: repo GitHub publik `newmeynova-ship-it/larastamu-kolaborasi`. AI lain membaca versi terbaru dari repo itu sebelum bekerja dan menyebut versi yang dibacanya. Isi repo hanya dokumen acuan + contoh kontrak tema, bukan kode engine, bukan rahasia.
+Versi dokumen: 6 — 25 Desember 2026, 12.35 WIB. Rumah dokumen ini: repo GitHub publik `newmeynova-ship-it/larastamu-kolaborasi`. AI lain membaca versi terbaru dari repo itu sebelum bekerja dan menyebut versi yang dibacanya. Isi repo hanya dokumen acuan + contoh kontrak tema, bukan kode engine, bukan rahasia.
 Pemilik proyek: MASMERD (owner). Keputusan akhir selalu milik owner bersama Muse. AI lain adalah kontributor: boleh berkreasi visual dan mengusulkan, tidak mengubah keputusan terkunci tanpa persetujuan owner.
 
 ---
@@ -34,6 +34,7 @@ Pemilik proyek: MASMERD (owner). Keputusan akhir selalu milik owner bersama Muse
 ### Harga & aturan bisnis terkunci
 - Regular **Rp55.000**, Premium **Rp99.000**, Signature **Rp149.000** (keputusan owner 25 Des 2026, harga mulai 55 ribu). Masa aktif Regular 6 bulan, Premium 12 bulan, Signature 12 bulan, perpanjangan Rp29.000 per 6 bulan.
 - Komisi reseller **30%**. DP minimum **50%**. Pembayaran manual, dikonfirmasi owner/admin.
+- Pembayaran manual ke BCA 0971683499, OVO 082220176222, GoPay 082282480122, ShopeePay 082220176222, semua a/n Meyrda Rinaldi. Konfirmasi bukti transfer ke WhatsApp Business admin 085883280311. Info ini terpasang di tab Order dashboard dengan tombol salin. Draft boleh diedit sebelum bayar; publish terbuka setelah DP/lunas terverifikasi.
 - Gerbang publish menurut tier: draft boleh dipratinjau dengan peringatan tier, publish diblokir bila tema di atas tier order, owner bisa override.
 - Bismillah di undangan adalah pilihan customer, bawaan menyala, bisa dimatikan.
 
@@ -41,7 +42,8 @@ Pemilik proyek: MASMERD (owner). Keputusan akhir selalu milik owner bersama Muse
 1. Uji alur bisnis end-to-end di produksi: customer uji daftar, order, konfirmasi pembayaran, edit undangan, upload foto asli ke B2, publish, link publik + link tamu pribadi, RSVP/ucapan masuk dashboard, pratinjau tautan WhatsApp (Open Graph), arsipkan undangan uji.
 2. Backup remote pertama (`wrangler d1 export`), lalu backup berkala + uji restore sebelum order customer pertama.
 3. Owner memverifikasi nama registrant di DomainMurah dan menyimpan kode EPP sendiri (tidak lewat chat).
-4. Tema berikutnya per tier (lihat aturan visual di bawah), isi tayang awal, instruksi pembayaran untuk customer.
+4. Tema berikutnya per tier (lihat aturan visual di bawah) dan isi tayang awal.
+5. Backlog diterima dari usulan Gemini (belum dijadwalkan, setelah uji end-to-end + backup): Simpan ke Kalender (Google Calendar + .ics, semua tier, tanpa migrasi) dan Ekspor CSV laporan RSVP/ucapan (tanpa migrasi) lebih dulu, lalu Moderasi Ucapan di dashboard (perlu migrasi kolom status ucapan, persetujuan owner), lalu penegakan batas galeri per tier.
 
 ---
 
