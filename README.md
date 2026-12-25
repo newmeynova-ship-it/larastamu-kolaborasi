@@ -2,7 +2,7 @@
 
 Dokumen hidup. Setiap ada perubahan penting di proyek, Muse memperbarui dokumen ini dan menaikkan nomor versinya. AI lain (Meta AI, Claude, ChatGPT, Gemini) membaca dokumen ini sebagai satu-satunya acuan bersama sebelum memberi saran, membuat tema, atau menulis kode untuk Laras Tamu.
 
-Versi dokumen: 8 — 25 Desember 2026, 14.50 WIB. Rumah dokumen ini: repo GitHub publik `newmeynova-ship-it/larastamu-kolaborasi`. AI lain membaca versi terbaru dari repo itu sebelum bekerja dan menyebut versi yang dibacanya. Isi repo hanya dokumen acuan + contoh kontrak tema, bukan kode engine, bukan rahasia.
+Versi dokumen: 9 — 25 Desember 2026, 17.45 WIB. Rumah dokumen ini: repo GitHub publik `newmeynova-ship-it/larastamu-kolaborasi`. AI lain membaca versi terbaru dari repo itu sebelum bekerja dan menyebut versi yang dibacanya. Isi repo hanya dokumen acuan + contoh kontrak tema, bukan kode engine, bukan rahasia.
 Pemilik proyek: MASMERD (owner). Keputusan akhir selalu milik owner bersama Muse. AI lain adalah kontributor: boleh berkreasi visual dan mengusulkan, tidak mengubah keputusan terkunci tanpa persetujuan owner.
 
 ---
@@ -43,7 +43,7 @@ Pemilik proyek: MASMERD (owner). Keputusan akhir selalu milik owner bersama Muse
 2. Backup remote pertama (`wrangler d1 export`), lalu backup berkala + uji restore sebelum order customer pertama.
 3. Owner memverifikasi nama registrant di DomainMurah dan menyimpan kode EPP sendiri (tidak lewat chat).
 4. Tema berikutnya per tier (lihat aturan visual di bawah) dan isi tayang awal. Landing baru gaya Claude v4 (disetujui owner) tayang 25 Des 2026: hero, kepercayaan, katalog asli, 5 langkah, fitur, paket + tabel, tanya jawab. Mode Coba terkunci owner: bukan Gratis, tanpa gratis 14 hari; draft/edit/pratinjau bebas, tamu coba maksimal 10, publish dan tamu tanpa batas setelah DP terverifikasi. Jenis acara lain disiapkan struktur, belum diolah. Brief UI login + dashboard gaya sama sudah dikirim ke Claude, menunggu pratinjau.
-5. Backlog diterima dari usulan Gemini (belum dijadwalkan, setelah uji end-to-end + backup): Simpan ke Kalender (Google Calendar + .ics, semua tier, tanpa migrasi) dan Ekspor CSV laporan RSVP/ucapan (tanpa migrasi) lebih dulu, lalu Moderasi Ucapan di dashboard (perlu migrasi kolom status ucapan, persetujuan owner), lalu penegakan batas galeri per tier.
+5. Backlog usulan Gemini: Simpan ke Kalender (Google Calendar + unduh .ics di kartu acara undangan) dan Ekspor CSV tamu/RSVP/ucapan dari panel Tamu dashboard **sudah tayang 25 Des 2026 sore**; restore drill backup remote pertama juga lulus hari yang sama (file SQL dipulihkan ke SQLite lokal, semua tabel terbaca). Berikutnya: Moderasi Ucapan di dashboard (perlu migrasi kolom status ucapan, persetujuan owner), lalu penegakan batas galeri per tier. Kuota Antigravity CLI habis 25 Des sore, reset sekitar 30 Des; pekerjaan kode sementara dikerjakan Muse langsung.
 
 ---
 
