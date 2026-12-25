@@ -2,7 +2,7 @@
 
 Dokumen hidup. Setiap ada perubahan penting di proyek, Muse memperbarui dokumen ini dan menaikkan nomor versinya. AI lain (Meta AI, Claude, ChatGPT, Gemini) membaca dokumen ini sebagai satu-satunya acuan bersama sebelum memberi saran, membuat tema, atau menulis kode untuk Laras Tamu.
 
-Versi dokumen: 2 — 25 Desember 2026, 11.05 WIB. Rumah dokumen ini: repo GitHub publik `newmeynova-ship-it/larastamu-kolaborasi`. AI lain membaca versi terbaru dari repo itu sebelum bekerja dan menyebut versi yang dibacanya. Isi repo hanya dokumen acuan + contoh kontrak tema, bukan kode engine, bukan rahasia.
+Versi dokumen: 3 — 25 Desember 2026, 11.05 WIB. Rumah dokumen ini: repo GitHub publik `newmeynova-ship-it/larastamu-kolaborasi`. AI lain membaca versi terbaru dari repo itu sebelum bekerja dan menyebut versi yang dibacanya. Isi repo hanya dokumen acuan + contoh kontrak tema, bukan kode engine, bukan rahasia.
 Pemilik proyek: MASMERD (owner). Keputusan akhir selalu milik owner bersama Muse. AI lain adalah kontributor: boleh berkreasi visual dan mengusulkan, tidak mengubah keputusan terkunci tanpa persetujuan owner.
 
 ---
@@ -104,6 +104,8 @@ Menerjemahkan definisi ke skema engine (canvas 390 lebar, frame elemen, binding 
 
 ## 4. Aturan visual per tier (usulan Muse, menunggu pengesahan owner)
 
+Keputusan owner yang sudah terkunci di bagian ini: tamu pribadi tanpa batas semua tier, tanpa biaya tambahan per tamu.
+
 Prinsip: tier membedakan **kekayaan visual dan gerak**, bukan fitur dasar. Semua tier tetap rapi, cepat, dan terbaca. Tidak ada tier yang sengaja dibuat jelek.
 
 ### Regular — Rp49.000
@@ -129,15 +131,16 @@ Prinsip: tier membedakan **kekayaan visual dan gerak**, bukan fitur dasar. Semua
 - Jumlah tema Signature dibatasi, tidak diobral; tiap tema punya cerita visual sendiri.
 - Aset paling berat tetap dijaga: total unduhan awal undangan diusahakan di bawah ±3 MB agar tamu di jaringan lemah tetap membuka.
 
-### Aturan fitur per tier (usulan Muse, menunggu pengesahan owner)
+### Aturan fitur per tier
 
 Semua tier: cover + nama tamu pribadi dari token link, quote, mempelai, countdown, kartu acara + tombol Maps, galeri, amplop digital + salin nomor, RSVP + ucapan, musik latar, pratinjau WhatsApp rapi, laporan pemesan.
 
-- **Regular**: tamu pribadi maks 100, galeri maks 6 foto, musik dari pustaka Laras Tamu.
-- **Premium**: tamu pribadi maks 300, galeri maks 12 foto, musik unggahan customer, varian foto/non-foto, pilihan warna aksen terbatas.
-- **Signature**: tamu pribadi maks 1.000, galeri maks 20 foto, video pembuka/motion, kustomisasi ornamen/warna, prioritas pengerjaan.
+- **Tamu pribadi tanpa batas di semua tier** (keputusan owner 25 Des 2026). Tidak ada biaya tambahan per tamu. Ini bahan jualan: customer tidak dijebak naik tier karena jumlah tamu.
+- **Regular**: galeri maks 6 foto, musik dari pustaka Laras Tamu.
+- **Premium**: galeri maks 12 foto, musik unggahan customer, varian foto/non-foto, pilihan warna aksen terbatas.
+- **Signature**: galeri maks 20 foto, video pembuka/motion, kustomisasi ornamen/warna, prioritas pengerjaan.
 
-Batas angka di atas usulan, belum terkunci, sampai owner mengesahkan. Fitur dasar tidak boleh dikunci di tier atas; tier membedakan kapasitas, kekayaan visual, dan kustomisasi.
+Batas galeri di atas usulan Muse, belum disahkan owner. Fitur dasar tidak boleh dikunci di tier atas; tier membedakan kekayaan visual, kapasitas foto, dan kustomisasi.
 
 ### Larangan semua tier
 - Tombol floating bagikan WhatsApp. Musik autoplay tanpa interaksi tamu. Teks kecil di bawah 12px untuk isi penting. Ornamen menutupi nama/tanggal/nama tamu. Aset jiplakan brand lain. Placeholder gambar stok generik sebagai hasil akhir.
