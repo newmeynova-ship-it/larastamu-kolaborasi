@@ -144,9 +144,22 @@ name/fullName/parents, couple.displayNameStacked, guest.name,
 event.dateText/timeText/venue/venueAddress/countdownDate,
 quote.text/source. Data di luar itu tidak tersedia untuk tema.
 
-Animasi elemen: `props.animation` dengan nama yang sudah ada di
-engine (`fade-up`, `pulse`, `sway`, `settle`, `rise`, `slow-zoom`).
-Tier Regular hanya `fade-up` + `pulse` tombol.
+Animasi elemen: `props.animation` memakai pustaka animasi engine.
+Semua nama ini tersedia dan boleh dipakai tema sesuai tier-nya:
+
+- Masuk (sekali): `fade`, `fade-up`, `fade-down`, `fade-left`,
+  `fade-right`, `rise`, `settle`, `settle-right`, `zoom-in`,
+  `zoom-out`, `blur-in`, `flip-in`, `rotate-in`, `bounce-soft`.
+- Hidup (berulang): `pulse`, `sway`, `swing`, `float`, `drift`,
+  `spin-slow`, `shimmer`, `slow-zoom`, `kenburns`.
+- `props.delayMs` menunda mulai animasi elemen.
+
+Pembagian tier: Regular hanya animasi masuk dasar (`fade`,
+`fade-up`, `fade-down`, `fade-left`, `fade-right`, `zoom-in`)
++ `pulse` tombol. Premium membuka semua animasi masuk + hidup
+ringan (`sway`, `swing`, `float`, `drift`, `shimmer`, `slow-zoom`).
+Signature membuka semuanya termasuk `spin-slow` dan `kenburns`.
+Semua animasi menghormati `prefers-reduced-motion`.
 
 ## Aset
 
