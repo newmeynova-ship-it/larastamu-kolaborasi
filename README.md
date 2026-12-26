@@ -2,7 +2,7 @@
 
 Dokumen hidup. Setiap ada perubahan penting di proyek, Muse memperbarui dokumen ini dan menaikkan nomor versinya. AI lain (Meta AI, Claude, ChatGPT, Gemini) membaca dokumen ini sebagai satu-satunya acuan bersama sebelum memberi saran, membuat tema, atau menulis kode untuk Laras Tamu.
 
-Versi dokumen: 9 — 25 Desember 2026, 17.45 WIB. Rumah dokumen ini: repo GitHub publik `newmeynova-ship-it/larastamu-kolaborasi`. AI lain membaca versi terbaru dari repo itu sebelum bekerja dan menyebut versi yang dibacanya. Isi repo hanya dokumen acuan + contoh kontrak tema, bukan kode engine, bukan rahasia.
+Versi dokumen: 10 — 26 Desember 2026, 08.35 WIB. Rumah dokumen ini: repo GitHub publik `newmeynova-ship-it/larastamu-kolaborasi`. AI lain membaca versi terbaru dari repo itu sebelum bekerja dan menyebut versi yang dibacanya. Isi repo hanya dokumen acuan + contoh kontrak tema, bukan kode engine, bukan rahasia.
 Pemilik proyek: MASMERD (owner). Keputusan akhir selalu milik owner bersama Muse. AI lain adalah kontributor: boleh berkreasi visual dan mengusulkan, tidak mengubah keputusan terkunci tanpa persetujuan owner.
 
 ---
@@ -26,7 +26,7 @@ Pemilik proyek: MASMERD (owner). Keputusan akhir selalu milik owner bersama Muse
 
 ### Tema
 - 5 tema lama (Sakinah, Jawa Keraton, Minang Gadang, Floral Romantic, Modern Minimal) dinilai owner jelek, sudah **diarsipkan** dari katalog (definisi tetap tersimpan, bisa dihidupkan lagi).
-- Katalog saat ini tepat **1 tema: Jawa Sogan, tier Premium**, demo di `larastamu.my.id/demo/jawa-sogan`, tombol "Lihat Contoh" di kartu katalog.
+- Katalog saat ini **2 tema: Jawa Sogan (Premium) dan Sage Envelope (Regular Rp55.000, amplop ivory segel emas, tayang 26 Des 2026, demo `larastamu.my.id/demo/sage-envelope`)**, demo di `larastamu.my.id/demo/jawa-sogan`, tombol "Lihat Contoh" di kartu katalog.
 - Jawa Sogan berasal dari paket Meta AI: 7 layer WebP transparan kanvas 1080×1920 (background sogan, joglo, gunungan kiri-kanan, frame gebyok, melati gantung, bunga merah bawah, wayang pengantin). Sudah diterjemahkan ke skema engine, v2: nama cover di sepertiga atas di antara gunungan, animasi layer (melati sway, gunungan settle, joglo fade-up, bunga rise, background slow-zoom, tombol pulse), section isi berlayer dengan kartu semi transparan.
 - Mode demo realistis: 6 ucapan dummy, RSVP demo bisa diisi/dikirim (sukses + ucapan muncul, berlabel mode demo, tidak tersimpan), amplop contoh dengan tombol salin, galeri contoh. Dummy hanya di mode demo.
 - **Tombol floating bagikan WhatsApp dihapus permanen** (keputusan owner). Tombol musik floating tetap bila ada musik.
