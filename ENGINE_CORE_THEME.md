@@ -129,13 +129,12 @@ jadi dilarang dipakai di Jalur A:
 - `countdown`: empat kotak Hari/Jam/Menit/Detik live, angka font
   display warna primary, latar surface.
 - `eventCard`: satu kartu acara gabungan: label Waktu & Tempat,
-  tanggal font display, jam, garis, venue, alamat, tombol Lihat
+  tanggal font display, jam, garis, venue, alamat, **peta Google Maps tertanam (semua tier)**, tombol Lihat
   Lokasi + Simpan ke Kalender + Unduh .ics. Engine hanya punya
   **satu** acara (akad/resepsi tidak terpisah) dan tombol .ics
   selalu ada. Tema yang butuh dua kartu acara terpisah atau tanpa
   .ics masuk Jalur B.
-- `gallery`: grid foto customer. `envelope`: kartu amplop digital
-  satu rekening. `rsvpForm`: form RSVP engine. `wishesList`:
+- `gallery`: grid foto customer. `envelope`: amplop digital gaya **kartu kredit** satu rekening + tombol salin nomor (semua tier). `rsvpForm`: form RSVP engine. `wishesList`:
   daftar ucapan engine. Gaya internal keempatnya bawaan engine,
   tema hanya mengatur token warna/font.
 
