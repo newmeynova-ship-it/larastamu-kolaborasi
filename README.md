@@ -2,7 +2,7 @@
 
 Dokumen hidup. Setiap ada perubahan penting di proyek, Muse memperbarui dokumen ini dan menaikkan nomor versinya. AI lain (Meta AI, Claude, ChatGPT, Gemini) membaca dokumen ini sebagai satu-satunya acuan bersama sebelum memberi saran, membuat tema, atau menulis kode untuk Laras Tamu.
 
-Versi dokumen: 13 — 26 Desember 2026, 09.45 WIB. Rumah dokumen ini: repo GitHub publik `newmeynova-ship-it/larastamu-kolaborasi`. AI lain membaca versi terbaru dari repo itu sebelum bekerja dan menyebut versi yang dibacanya. Isi repo hanya dokumen acuan + contoh kontrak tema, bukan kode engine, bukan rahasia.
+Versi dokumen: 14 — 26 Desember 2026, 10.20 WIB. Rumah dokumen ini: repo GitHub publik `newmeynova-ship-it/larastamu-kolaborasi`. AI lain membaca versi terbaru dari repo itu sebelum bekerja dan menyebut versi yang dibacanya. Isi repo hanya dokumen acuan + contoh kontrak tema, bukan kode engine, bukan rahasia.
 Pemilik proyek: MASMERD (owner). Keputusan akhir selalu milik owner bersama Muse. AI lain adalah kontributor: boleh berkreasi visual dan mengusulkan, tidak mengubah keputusan terkunci tanpa persetujuan owner.
 
 ---
@@ -197,3 +197,8 @@ Blocker dilaporkan format: kontrak tidak didukung, file paket yang mensyaratkan,
 ## Engine Core Theme (acuan wajib AI pembuat tema, 26 Des 2026)
 
 File `ENGINE_CORE_THEME.md` di repo ini adalah penjelasan persis cara engine me-render tema. AI pembuat tema wajib membacanya sebelum brief dikunci dan memilih jalur sejak awal: **Jalur A tema engine** (definisi JSON skema engine, renderer generik, import tinggal pasang, desain hidup di dalam batas elemen engine termasuk judul section otomatis dan satu kartu acara gabungan) atau **Jalur B theme-css** (CSS + kontrak DOM sendiri, renderer khusus, lebih lama). Jangan mencampur keduanya dan jangan menjanjikan visual di luar kemampuan jalur yang dipilih.
+
+
+## Add-on berbayar (keputusan owner 26 Des 2026)
+
+Fitur tambahan dijual sebagai add-on di luar tier, masing-masing punya sakelar on/off per undangan di dashboard: QR check-in tamu, pengingat WhatsApp H-3/H-1, love story, live streaming embed, twibbon/filter foto, video pembuka, musik pilihan sendiri, domain custom, tambah galeri per 10 foto. Engine membaca flag add-on dari data undangan; flag mati berarti fitur tidak dirender. Harga add-on ditetapkan owner terpisah. Detail kontrak flag di `ENGINE_CORE_THEME.md`.

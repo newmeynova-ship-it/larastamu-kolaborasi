@@ -180,3 +180,35 @@ Kebutuhan seperti itu berarti Jalur B sejak brief.
 Muse mengimport apa adanya: salin aset, daftarkan definisi,
 verifikasi, status imported sampai owner menyetujui visual,
 baru published.
+
+
+## Add-on dan sakelar fitur (feature flags)
+
+Fitur tambahan di luar tier dijual sebagai add-on dan **wajib punya
+sakelar on/off per undangan** di dashboard. Engine membaca flag dari
+data undangan, bukan dari tema: tema tidak boleh menghidupkan fitur
+yang flag-nya mati, dan tidak boleh menyembunyikan fitur yang
+flag-nya menyala dan sudah dibayar.
+
+Daftar add-on resmi: `qrCheckin`, `waReminder`, `loveStory`,
+`liveStreaming`, `twibbon`, `openingVideo`, `customMusic`,
+`customDomain`, `extraGallery`. Bentuk data:
+
+```json
+"addons": {
+  "qrCheckin": { "enabled": true, "purchasedAt": "2026-12-26" },
+  "loveStory": { "enabled": false }
+}
+```
+
+Aturan:
+
+- `enabled: false` atau add-on tidak ada berarti elemen fitur itu
+  tidak dirender sama sekali, bukan dirender lalu disembunyikan.
+- Sakelar di dashboard hanya bisa menyalakan add-on yang sudah
+  dibeli; mematikan selalu boleh.
+- Tema Jalur A menyatakan dukungan add-on lewat section/element
+  opsional; tema yang tidak mendukung add-on tertentu wajib
+  menyatakannya di brief, dan dashboard memperingatkan customer
+  sebelum membeli.
+- Harga add-on ditetapkan owner terpisah dari harga tier.
