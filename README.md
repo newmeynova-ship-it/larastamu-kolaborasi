@@ -2,7 +2,7 @@
 
 Dokumen hidup. Setiap ada perubahan penting di proyek, Muse memperbarui dokumen ini dan menaikkan nomor versinya. AI lain (Meta AI, Claude, ChatGPT, Gemini) membaca dokumen ini sebagai satu-satunya acuan bersama sebelum memberi saran, membuat tema, atau menulis kode untuk Laras Tamu.
 
-Versi dokumen: 11 — 26 Desember 2026, 08.42 WIB. Rumah dokumen ini: repo GitHub publik `newmeynova-ship-it/larastamu-kolaborasi`. AI lain membaca versi terbaru dari repo itu sebelum bekerja dan menyebut versi yang dibacanya. Isi repo hanya dokumen acuan + contoh kontrak tema, bukan kode engine, bukan rahasia.
+Versi dokumen: 12 — 26 Desember 2026, 09.35 WIB. Rumah dokumen ini: repo GitHub publik `newmeynova-ship-it/larastamu-kolaborasi`. AI lain membaca versi terbaru dari repo itu sebelum bekerja dan menyebut versi yang dibacanya. Isi repo hanya dokumen acuan + contoh kontrak tema, bukan kode engine, bukan rahasia.
 Pemilik proyek: MASMERD (owner). Keputusan akhir selalu milik owner bersama Muse. AI lain adalah kontributor: boleh berkreasi visual dan mengusulkan, tidak mengubah keputusan terkunci tanpa persetujuan owner.
 
 ---
@@ -170,3 +170,25 @@ Pembatasan tier mengikuti pola pasar atas keputusan owner 25 Des 2026: Regular g
 - Tombol floating WhatsApp tidak ada. Demo wajib realistis dengan dummy berlabel.
 - UI dashboard gaya mobile modern bersih, aksen emerald `#00b578`, mobile-first, target sentuh 44px.
 - Brief dulu baru eksekusi; owner memutuskan, Muse membangun dan memverifikasi.
+
+
+## Protokol Import Tema (terpasang 26 Des 2026, perintah owner)
+
+Berlaku untuk semua tema, semua AI, semua engine renderer. Tujuan: tema terkunci tampil identik setelah import. Adaptasi diam-diam adalah kegagalan import, bukan inisiatif.
+
+1. Paket tema adalah sumber kebenaran desain: brief terkunci, `theme.json`, `layout.spec.json`, `src/theme.css`, golden screenshot mengalahkan kebiasaan renderer engine.
+2. Fail closed: engine tidak mendukung kontrak tema, import berhenti sebagai blocker. Dilarang fallback renderer generik, komponen mirip, separator/font/susunan lain, tombol tambahan.
+3. Tidak ada elemen di JSON, tidak ada elemen di layar. Judul, label, ikon, tombol, teks yang tidak didefinisikan tema tidak boleh ditambahkan.
+4. Build sukses bukan bukti selesai. Selesai berarti validator, pemeriksaan DOM, perbandingan screenshot lulus.
+
+Syarat paket: `BRIEF.md` terkunci bertanggal persetujuan owner; `theme.json` (id, tier, harga, palet, font, opsi, section, element, `renderMode`, `layoutVersion`, `requiredCapabilities`, `forbiddenElements`); `layout.spec.json` posisi cover dan susunan elemen semua section termasuk style token tiap teks, aset separator, daftar tombol, lebar kartu, aturan scroll; `src/theme.css` class berprefix tema; `assets/` + `assets.manifest.json` ukuran dan sha256; `demo-data.json`; `tests/golden/` screenshot per section dan varian; `tests/ACCEPTANCE_CHECKLIST.md` + tes DOM otomatis; `theme.lock.json` hash file kunci; `README_IMPORT.md` + `ENGINE_CONTRACT.md`. Layout detail sebagian section belum boleh dikunci; section umum wajib diuraikan jadi elemen eksplisit.
+
+Capability: tema menyatakan `requiredCapabilities`; satu saja tidak didukung engine, import gagal sebelum kode diubah. `renderMode: "theme-css"` memakai CSS dan DOM kontrak apa adanya. `renderMode: "layout-spec"` hanya setelah interpreter lulus tes visual minimal tiga tema berbeda karakter; sebelum itu tema terkunci memakai renderer khusus. Elemen tidak dikenal membuat build gagal, dilarang dilewati/disembunyikan/diganti.
+
+Alur wajib: baca README_IMPORT, BRIEF, ENGINE_CONTRACT; jalankan validator, gagal berhenti; periksa capability; tulis rencana import + daftar penyimpangan diperkirakan, tidak kosong wajib persetujuan owner sebelum coding; import aset/CSS/definisi tanpa mengubah file kunci, hash salinan sama; render DOM persis kontrak dengan demo-data paket; tes DOM + screenshot 360/390/430px semua section dan varian; bandingkan golden, laporkan file diubah, hasil tes, screenshot, penyimpangan akhir.
+
+Status tema: `draft` → `imported` (belum terbukti identik, tidak boleh dijual/demo publik) → `verified` (validator, tes DOM, screenshot lulus, owner menyetujui visual) → `published` (boleh katalog dan demo publik).
+
+Larangan keras: mengganti separator, font peran, palet, susunan section; menambah judul/label/tombol/teks bawaan engine; menggabung/memecah kartu di luar layout spec; memakai data demo engine untuk verifikasi; mengedit manual salinan aset/CSS tema di engine; menyatakan selesai hanya karena halaman terbuka.
+
+Blocker dilaporkan format: kontrak tidak didukung, file paket yang mensyaratkan, kemampuan engine yang kurang, opsi perbaikan engine. Jangan menawarkan desain pengganti kecuali owner meminta.
